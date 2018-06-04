@@ -1,5 +1,5 @@
 **Getting Starded with Craftmoto**
 
-* [Importing Models To CraftMoto](https://github.com/Waterkan/Craftmoto-Wiki/wiki/Importing-Models)
-* [Creating Vehicle Config](https://github.com/Belus1/Craftmoto-Wiki/wiki/Config)
-* [Setting Vehicle Seats](https://github.com/Belus1/Craftmoto-Wiki/wiki/Seats)
+* [Importing Models To CraftMoto](https://github.com/Craftmoto/Craftmoto-Wiki/wiki/Importing-Models)
+* [Creating Vehicle Config](https://github.com/Craftmoto/Craftmoto-Wiki/wiki/Config)
+* [Setting Vehicle Seats](https://github.com/Craftmoto/Craftmoto-Wiki/wiki/Seats)
