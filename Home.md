@@ -3,7 +3,7 @@
 ## Dear new user of Craftmoto, welcome to the Official Craftmoto wiki! 
 
 
-![](https://imgur.com/a/yFw7Mid)
+![](https://imgur.com/1iSXmwG)
 
 
 ### This wiki should be able to set up your own vehicle and try to explain content related to craftmoto as much as possible.
