@@ -2,4 +2,4 @@
 ![](https://www.youtube.com/watch?v=I7uf6wOLkOg)
 
 ## Nullblox makes amazing time-lapse and tutorial videos, Cubik costs money but the support for it is in a far bigger quality and quantity.
-![TEST](https://img.youtube.com/vi/iS7xeriOu80&t/0.jpg)
+![](https://img.youtube.com/vi/iS7xeriOu80&t=/0.jpg)
