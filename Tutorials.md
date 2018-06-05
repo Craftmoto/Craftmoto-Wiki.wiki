@@ -1,5 +1,5 @@
 ## I unfortunately could not find a tutorial that was in english and showed the basic mechanics of Blockbench
-![](https://www.youtube.com/watch?v=I7uf6wOLkOg)
+[Watch the video here](https://www.youtube.com/watch?v=I7uf6wOLkOg)
 
 ## Nullblox makes amazing time-lapse and tutorial videos, Cubik costs money but the support for it is in a far bigger quality and quantity.
-![](https://img.youtube.com/vi/iS7xeriOu80&t=/0.jpg)
+[Watch the video here](https://www.youtube.com/watch?v=iS7xeriOu80&t=)
