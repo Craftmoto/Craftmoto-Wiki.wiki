@@ -1,4 +1,4 @@
-## I unfortunately could not find a tutorial that was in english and showed the basic mechanics of Blockbench
+## I unfortunately could not find a tutorial that was in english and showed the basic mechanics of Blockbench They do have [Their Own Documentation](https://blockbench.net/docs.html) though
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=I7uf6wOLkOg
 " target="_blank"><img src="http://img.youtube.com/vi/I7uf6wOLkOg/0.jpg" 
 alt="" width="480" height="360" border="10" /></a>
