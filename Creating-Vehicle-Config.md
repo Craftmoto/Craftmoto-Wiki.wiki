@@ -1,11 +1,9 @@
 **_Warning_** 
 Before we begin, we want to tell you that everything you do is at your own risk. **Any damages you create to your own property is not our responsibility!**
 
-## What you will need. 
+## What you will need
 * A more advanced notepad program or scripting program ( Recommended [NotePad++](https://notepad-plus-plus.org/download/v7.5.6.html) Or [Sublime Text](https://www.sublimetext.com/3))
 * Server file access (Plguins/Craftmoto)
 
 ## Getting started
-* Go to Plugins/Craftmoto/vehicles in your server files
-* Create a new .yml with the name of you vehicle (Example: Car.yml)
-
+Start by going to Plugins/Craftmoto/vehicles in your server files and creating a new .yml with the name of you vehicle (Example: Car.yml)
