@@ -6,4 +6,4 @@ Before we begin, we want to tell you that everything you do is at your own risk.
 * Server file access (Plguins/Craftmoto)
 
 ## Getting started
-Start by going to Plugins/Craftmoto/vehicles in your server files and creating a new .yml with the name of you vehicle (Example: Car.yml)
+Start by going to Plugins/Craftmoto/vehicles in your server files. Create a new .yml file with the name of your vehicle (Example: Car.yml)
