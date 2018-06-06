@@ -66,3 +66,6 @@ _If you need an image reference, click on the number of the step!_
 
 [1.](https://i.imgur.com/m1DH382.png) First you click on the `File` button above, after that you go to the `Export` tab and click on `Blockmodel`
 
+[2.](https://i.imgur.com/xPQzBXc.png)After that, you navigate to the resource pack folder's model folder (`.minecraft\resourcepacks\INSERT RESOURCE PACK NAME\assets\minecraft\models\block`) and then you want to replace the specified model (`.json file`) and click on save.
+
+[3.](https://i.imgur.com/NuiDjUo.png)After you load your resource pack, your model should be in-game right now!
