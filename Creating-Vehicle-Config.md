@@ -12,9 +12,11 @@ Start by going to Plugins/Craftmoto/vehicles in your server files. Create a new 
 
 ![](https://cdn.discordapp.com/attachments/402248842319495169/457415357238476810/unknown.png)
 
-Now go to plugins\Craftmoto\addons\helmet. Create a fle named (VehicleName)_body.yml (Example: Car_body.yml)
+Now go to plugins\Craftmoto\addons\helmet. Create a file named (VehicleName)_body.yml (Example: Car_body.yml)
 
 **Should look like this**
 
-![](https://cdn.discordapp.com/attachments/402248842319495169/457417892003315738/unknown.png)`
+![](https://cdn.discordapp.com/attachments/402248842319495169/457417892003315738/unknown.png)
+
+You now should have 2 files _Car.yml_ in Plugins/Craftmoto/vehicles and _Car_body.yml_ in plugins\Craftmoto\addons\helmet
 
